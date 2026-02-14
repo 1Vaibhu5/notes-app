@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>📝 My Notes</h1>
+
+    <!-- 🔍 Search -->
+    <input type="text" id="search" placeholder="Search notes..." />
+
+    <!-- ➕ Add Note -->
+    <textarea id="noteInput" placeholder="Write your note..."></textarea>
+    <button id="addBtn">Add Note</button>
+
+    <!-- 📁 Export -->
+    <button onclick="exportTXT()">Export TXT</button>
+
+    <!-- 📦 Notes Container -->
+    <div id="notesContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
